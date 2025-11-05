@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer type="text/javascript" src="/basic-events.js"></script>
+
+</head>
+<body>
+    <h1>Am I Hungry?</h1>
+    <p id="hungry">I Am Hungry</p>
+    <p id="full" hidden>I Am Full</p>
+
+    <!--create a input button that will feed the person and show the p-id full and hide the p-id hungry-->
+    <input type="button" id="mybutton" value="Click to Feed Me">
+
+    <!--you can also call functions from the html side if using a button.  This means we do not have to add an event listener -->
+    <!--instead the button comes with the listener built in, and we just point to the function -->
+    <button onclick="displayDate()">Display the Date</button>
+    <p id="showDate"></p>
+</body>
+</html>
